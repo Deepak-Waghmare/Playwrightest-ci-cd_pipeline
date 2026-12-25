@@ -1,20 +1,20 @@
-import {test as base ,expect,Page} from "@playwright/test";
+// import {test as base ,expect,Page} from "@playwright/test";
 
-type Myfixture={
+// type Myfixture={
 
-    loginpage:Page;
-}
+//     loginpage:Page;
+// }
 
-base.extend<Myfixture>({
+// base.extend<Myfixture>({
 
-loginpage:async({page},use)=>{
+// loginpage:async({page},use)=>{
 
-    await page.goto("");
-    await use(page);
-
-
-}
+//     await page.goto("");
+//     await use(page);
 
 
+// }
 
-});
+
+
+// });
